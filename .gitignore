@@ -1,0 +1,12 @@
+# Python bytecode and local virtual environment
+__pycache__/
+*.pyc
+/.venv/
+
+# Local credentials
+.env
+.env.*
+
+# Runtime learning progress and its temporary write files
+/progress.md
+/.progress.md.*.tmp
